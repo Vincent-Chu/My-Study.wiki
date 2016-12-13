@@ -1,4 +1,4 @@
-## Adding extra R packages in Dockerfile
+## Install R packages
 
 <pre>
 #FROM base
