@@ -2,3 +2,6 @@ https://waterprogramming.wordpress.com/2013/02/14/connecting-to-an-ipython-html-
 
 http://www.learn4master.com/tools/jupyter-notebook/how-to-access-ipython-notebook-running-on-remote-server
 
+http://www.datascienceassn.org/content/installation-quickstart-tensorflow-anaconda-jupyter
+
+
