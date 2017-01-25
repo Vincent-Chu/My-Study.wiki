@@ -6,5 +6,6 @@ http://www.datascienceassn.org/content/installation-quickstart-tensorflow-anacon
 
 https://docs.continuum.io/anaconda/install#linux-install
 
+http://stackoverflow.com/questions/35628221/anaconda-with-tensorflow-no-module-named-any-pb2
 
 
