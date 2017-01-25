@@ -4,4 +4,7 @@ http://www.learn4master.com/tools/jupyter-notebook/how-to-access-ipython-noteboo
 
 http://www.datascienceassn.org/content/installation-quickstart-tensorflow-anaconda-jupyter
 
+https://docs.continuum.io/anaconda/install#linux-install
+
+
 
